@@ -1,0 +1,26 @@
+# Bybit Sentinel Trading Skill (Neuro-Hedge Phase 1)
+
+This Skill instructs the agent on how to use the official Bybit MCP server for autonomous market analysis, account management, and risk-controlled trade execution.
+
+## 1. Core Goal
+Achieve "Sentinel" phase intelligence: process voice/text commands, perform multi-dimensional technical analysis, and execute trades with strict Stop-Loss/Take-Profit (SL/TP) after human approval.
+
+## 2. Market Intelligence & Analysis
+- **get_tickers**: Real-time price and 24h change tracking.
+- **get_klines**: Historical data for technical indicators (RSI, MACD, Volume Profile).
+- **get_orderbook**: Liquidity assessment before execution.
+
+## 3. Execution & Safety Protocols
+- **Mandatory SL/TP**: Every `place_order` call must include specific `takeProfit` and `stopLoss` prices.
+- **Risk Limit**: Single trade risk is capped at 2% of total account equity.
+- **Sovereignty**: Agent must submit a "Pre-execution Report" for voice/biometric approval before any market action.
+- **Testnet First**: All strategies must be validated on `BYBIT_TESTNET=true` before live deployment.
+
+## 4. Human Approval Workflow
+1. **Proposal**: Agent identifies a high-ROI opportunity and presents it on the dashboard.
+2. **Review**: You review entry, exit, and risk metrics.
+3. **Command**: You provide authorization (e.g., "Approved. Execute BTC long").
+4. **Action**: Agent executes and monitors 24/7.
+
+---
+*Created by: quant-trading-dev | Version: 1.0.0 (Sentinel)*

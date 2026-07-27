@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuro-Hedge AI | Neural Trading Interface</title>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { background-color: #0a0b0d; color: #ffffff; font-family: sans-serif; }
+        .glass { background: rgba(22, 24, 29, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(0, 242, 255, 0.1); }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+        // [Futuristic React Dashboard Code - Optimized for Mobile & Desktop]
+        // Accessible live at: https://pearly-knoll-teyz.here.now/
+        const App = () => (
+            <div className="min-h-screen p-8 bg-[#0a0b0d]">
+                <h1 className="text-3xl font-bold text-[#00f2ff] mb-8">Neuro-Hedge AI Terminal</h1>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div className="glass p-6 rounded-2xl">
+                        <h2 className="text-gray-400">Portfolio Value</h2>
+                        <p className="text-2xl font-bold">$248,592.12</p>
+                    </div>
+                    <div className="glass p-6 rounded-2xl">
+                        <h2 className="text-gray-400">Neural ROI</h2>
+                        <p className="text-2xl font-bold text-green-400">+184.2%</p>
+                    </div>
+                    <div className="glass p-6 rounded-2xl">
+                        <h2 className="text-gray-400">Confidence</h2>
+                        <p className="text-2xl font-bold">99.98%</p>
+                    </div>
+                </div>
+                <div className="mt-8 glass p-8 rounded-2xl">
+                    <h2 className="text-xl font-bold mb-4">Human Command Center</h2>
+                    <div className="bg-[#16181d] p-4 rounded-xl border border-[#00f2ff]/20">
+                        <p className="text-sm text-[#00f2ff]">NEW PROPOSAL: BTC/USDT Long @ $64,200</p>
+                        <div className="flex gap-4 mt-4">
+                            <button className="px-6 py-2 bg-[#00f2ff] text-black font-bold rounded-lg">APPROVE</button>
+                            <button className="px-6 py-2 border border-red-500 text-red-500 rounded-lg">REJECT</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        );
+        ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+    </script>
+</body>
+</html>
